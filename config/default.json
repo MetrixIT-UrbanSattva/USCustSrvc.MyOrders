@@ -1,0 +1,31 @@
+{
+    "appName": "Kaia Mart Vendor Customers - My Orders",
+    "license": "Copyright (C) Skill Works IT - All Rights Reserved. Unauthorized copying of this file, via any medium is strictly prohibited. Proprietary and confidential. Written by Skill Works IT <contact@skillworksit.com>, Jan 2023",
+    "mySalt": "86cf75841318f5137097f2157d9a9ea5",
+    "mySaltLen": 32,
+    "myCity": "Hyderabad",
+    "myState": "Telangana",
+    "myCountry": "India",
+
+    "logName": "KMVCDOrdersLogger",
+    "logFilesPath": "logs/uscdorders.api.log",
+    "logDtPattern": "YYMMDD",
+    "logFilesLevel": "debug",
+
+    "mobSessionExpireType": "days",
+    "mobSessionExpire": 90,
+    "webSessionExpireType": "days",
+    "webSessionExpire": 3,
+    "otpSessionExpireType": "minutes",
+    "otpSessionExpire": 10,
+
+    "pgcPercent": 3,
+
+    "collCustsSalesOrders": "uscd_custs_sales_orders",
+    "collCustsSOGrps": "uscd_custs_so_grps",
+    "collCustsSOGrpsLfcs": "uscd_custs_so_grps_lfcs",
+    "collCustsSOItems": "uscd_custs_so_itms",
+    "collCustsSOItemsLfcs": "uscd_custs_so_itms_lfcs",
+    "collCustsSOLfcs": "uscd_custs_so_lfcs",
+    "collCustsSOPmts": "uscd_custs_so_pmts"
+}
